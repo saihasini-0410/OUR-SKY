@@ -1,0 +1,14 @@
+# Core API framework
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+
+# Image processing (OpenCV + NumPy + Pillow + scikit-image SSIM)
+opencv-python==4.10.0.84
+numpy==2.1.3
+pillow==11.0.0
+scikit-image==0.26.0
+
+# Testing
+pytest==8.3.4
+httpx==0.28.1
